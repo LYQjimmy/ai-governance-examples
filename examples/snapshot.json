@@ -1,0 +1,9 @@
+{
+  "branches": [
+    "main",
+    "develop",
+    "tool/example"
+  ],
+  "default_branch": "main",
+  "synthetic": true
+}

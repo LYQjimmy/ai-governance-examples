@@ -1,0 +1,8 @@
+{
+  "mode": "review-only",
+  "branches": {
+    "stable": "main",
+    "integration": "develop",
+    "tool": "tool/example"
+  }
+}
